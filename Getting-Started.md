@@ -23,9 +23,12 @@ An Avatax accoutn/subscription will be needed to and the configure the Avatax se
 ![](http://cl.ly/VB4j/avatax_1.png)
 
 3. Configure the Tax category codes that are mirrored in the Avalara site; the description is being passed through the Avalara Rest service.
+
 ![](http://cl.ly/VAqK/avatax_3.png)
 
 4. Edit the Shipping Methods configuration settings, to add Tax Use Code for each type of Shipping Method.  The Use code must be matched to a value that is configured in the Avalara site.
 ![](http://cl.ly/VB92/avatax_4.png)
+
 5. Configure specific users to utilize Customer Code, Avalara Entity Use Code, and Exemption number; Customer Code and Exemption Number are sourced from the Avalara site and the Avalara Entity Use code is a searchable drop down that was previously configured in the system.
+
 ![](http://cl.ly/VB0L/avatax_5.png)
