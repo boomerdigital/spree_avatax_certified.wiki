@@ -10,7 +10,7 @@ Rails 4
 
 ## Installation
  * Add the following line to your application's Gemfile after the gem 'spree' line: 
-`gem 'spree_avatax_certified', :git => 'git://github.com/railsdog/spree_avatax_certified.git'`
+`gem 'spree_avatax', :git => 'git://github.com/railsdog/spree_avatax_certified.git'`
  * Install the gem using Bundler: 
 `bundle install`
  * Copy & run migrations:
