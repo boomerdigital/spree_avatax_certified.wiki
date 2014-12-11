@@ -14,7 +14,7 @@ Rails 4
  * Install the gem using Bundler: 
 `bundle install`
  * Copy & run migrations:
-` bundle exec rails g spree_avatax_certified:install`
+` bundle exec rails g spree_avatax:install`
 
 ## Configuration:
 An Avatax accoutn/subscription will be needed to and the configure the Avatax settings, Avatax entity use codes, and Tax category codes in the Spree Admin UI.  Please visit the Avalara site first to get an account on their site along with configuring entity use codes and tax category codes.  An Avalara representative will assist in configuring the Avalara web site; which will be used as a data source for configuring the Spree Admin site.
