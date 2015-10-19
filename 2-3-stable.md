@@ -26,8 +26,7 @@ Setup
 ![avalara_entity_use_codes](https://cloud.githubusercontent.com/assets/6445334/5671017/f468e2d6-9752-11e4-8e53-efd95feeffb1.png)
 
 
-- Edit Tax Categories configuration settings. If left blank, the tax code will default to P0000000.
-![taxcategories](https://cloud.githubusercontent.com/assets/6445334/5671227/2b840c18-9754-11e4-9f68-99efbfcc9fcd.png)
+- Edit Tax Categories configuration settings. The tax code should be inputted into the description column. If left blank, the tax code will default to P0000000.
 
 
 - Make sure you have your tax rates set up for each tax category you have available on your site. If you use clothing, electronics, and shipping, there should be a tax rate for each of those.
